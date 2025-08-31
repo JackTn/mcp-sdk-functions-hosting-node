@@ -1,6 +1,9 @@
 {
     "IsEncrypted": false,
     "Values": {
-        "FUNCTIONS_WORKER_RUNTIME": "node"
+        "FUNCTIONS_WORKER_RUNTIME": "node",
+        "SQL_SERVER_NAME": "azuresdkbi-server.database.windows.net",
+        "SQL_DATABASE_NAME": "azuresdkbi",
+        "SQL_SERVER_PORT": "1433"
     }
 }

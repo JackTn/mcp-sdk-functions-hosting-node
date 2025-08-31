@@ -410,3 +410,5 @@ FodyWeavers.xsd
 *.msp
 
 .DS_Store
+
+dist/
